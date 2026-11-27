@@ -1,0 +1,6 @@
+@AspNetIdentityProvider_HostAddress = http://localhost:5102
+
+GET {{AspNetIdentityProvider_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
